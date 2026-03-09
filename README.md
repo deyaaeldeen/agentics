@@ -76,6 +76,11 @@ You can use the "/plan" agent to turn the reports into actionable issues which c
 
 - [🔍 Daily Malicious Code Scan](docs/daily-malicious-code-scan.md) - Daily scan of recent code changes for suspicious patterns indicating malicious activity or supply chain attacks
 
+### Defending Workflows
+
+- [🔒 Close Suspicious PRs](docs/close-suspicious-prs.md) - Detect and auto-close pull requests that exhibit supply-chain attack patterns (injection, CI/CD tampering, dependency poisoning)
+- [🔒 Close Suspicious Issues](docs/close-suspicious-issues.md) - Detect and auto-close issues carrying injection payloads targeting CI/CD systems
+
 ## Maintainer
 
 - [🛡️ AI Moderator](docs/ai-moderator.md) - Automatically detect and moderate spam, link spam, and AI-generated content
